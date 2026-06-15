@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "hooks": {
+    "stop": [
+      {
+        "command": "./hooks/goal-gate.mjs",
+        "loop_limit": null
+      }
+    ],
+    "beforeSubmitPrompt": [
+      {
+        "command": "./hooks/goal-prompt.mjs",
+        "matcher": "UserPromptSubmit"
+      }
+    ],
+    "sessionStart": [
+      {
+        "command": "./hooks/goal-context.sh"
+      }
+    ]
+  }
+}

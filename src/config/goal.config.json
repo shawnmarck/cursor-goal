@@ -1,0 +1,14 @@
+{
+  "max_turns": 20,
+  "judge": {
+    "model": "gpt-5.5-high-fast",
+    "timeout_seconds": 120
+  },
+  "verify_commands": [],
+  "verify_trusted": false,
+  "verify_user_in_untrusted_workspaces": false,
+  "trusted_workspaces": [],
+  "continuation_sentinel": "[goal-continue]",
+  "fail_open": true,
+  "max_consecutive_parse_failures": 3
+}
